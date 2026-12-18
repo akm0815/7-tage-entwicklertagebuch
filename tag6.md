@@ -1,7 +1,7 @@
 # Tag 6
 
 ## Was habe ich gelernt?
-Gleich lerne ich wie ich Tag 7 voll automatisch erstellt wird
+Gleich lerne ich, wie Tag 7 voll automatisch erstellt wird.
 
 ## Welches Problem hatte ich?
 Bisher wieder keins.
